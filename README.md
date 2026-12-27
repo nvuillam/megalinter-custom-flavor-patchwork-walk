@@ -2,7 +2,7 @@
 
 This custom MegaLinter aims to have an optimized Docker image size.
 
-It is built from official MegaLinter images, but is maintained on [nvuillam/megalinter-custom-flavor-patchwork](https://github.com/nvuillam/megalinter-custom-flavor-patchwork) by Nicolas Vuillamy
+It is built from official MegaLinter images, but is maintained on [nvuillam/megalinter-custom-flavor-patchwork-walk](https://github.com/nvuillam/megalinter-custom-flavor-patchwork-walk) by Nicolas Vuillamy
 
 ## Embedded linters
 
@@ -53,8 +53,8 @@ It is built from official MegaLinter images, but is maintained on [nvuillam/mega
 
 Follow [MegaLinter installation guide](https://megalinter.io/latest/install-assisted/), and replace related elements in the workflow.
 
-- **GitHub Action**: On MegaLinter step in `.github/workflows/mega-linter.yml`, define `uses: nvuillam/megalinter-custom-flavor-patchwork@main`
-- **Docker image**: Replace official MegaLinter image with `ghcr.io/nvuillam/megalinter-custom-flavor-patchwork/megalinter-custom-flavor:latest`
+- **GitHub Action**: On MegaLinter step in `.github/workflows/mega-linter.yml`, define `uses: nvuillam/megalinter-custom-flavor-patchwork-walk@main`
+- **Docker image**: Replace official MegaLinter image with `ghcr.io/nvuillam/megalinter-custom-flavor-patchwork-walk/megalinter-custom-flavor:latest`
 
 ## How the flavor is generated and updated
 
